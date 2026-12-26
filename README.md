@@ -2,6 +2,10 @@
 
 ![n8n.io - Workflow Automation](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-logo.png)
 
+## Status
+
+Legacy API-key integration (send message + webhook trigger). It is not part of MCP app plugin generation; prefer JoAi's hosted MCP endpoints for new agent integrations.
+
 This is an n8n community node that provides integration with JoAi (AI Agent Platform). It allows you to send messages as AI agents and receive real-time webhooks for agent events.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/reference/license/) workflow automation platform.
